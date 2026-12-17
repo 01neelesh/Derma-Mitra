@@ -1,137 +1,68 @@
-# 🌿 Derma Mitra: AI-Powered Multilingual Skin Disease Detection
+# DERMA MITRA / ANDROID PROTOTYPE
 
-**Derma Mitra** is a mobile application that democratizes dermatological care—especially in underserved rural areas. Powered by advanced AI, it delivers fast, preliminary diagnoses of common skin conditions right from a smartphone, empowering users with critical health insights.
+<p align="center"><strong>EXPLORING ACCESSIBLE, MOBILE-FIRST SKIN HEALTH INFORMATION</strong></p>
+<p align="center"><code>ANDROID</code> · <code>KOTLIN</code> · <code>MOBILE ML EXPERIMENT</code></p>
 
----
+Derma Mitra is an Android project exploring how on-device image classification and a guided mobile experience could support access to skin-health information. The repository describes a prototype that combines image capture, a TensorFlow Lite model, multilingual screens, and specialist discovery concepts.
 
-## ✨ Key Features
+> **Important health notice:** This is an experimental software project, not a medical device or diagnostic service. Model outputs can be wrong and must not be used to diagnose, treat, or rule out a condition. Users should consult a qualified healthcare professional for medical concerns. The repository does not establish clinical validation, regulatory approval, or HIPAA/GDPR compliance.
 
-### 🧠 AI-Driven Diagnostics
-Uses a compact and powerful TensorFlow Lite model (CNN-based) to detect **7 skin lesion types**:
-- Actinic Keratosis (AKIEC)
-- Basal Cell Carcinoma (BCC)
-- Benign Keratosis-like Lesions (BKL)
-- Dermatofibroma (DF)
-- Melanoma (MEL)
-- Melanocytic Nevi (NV)
-- Vascular Lesions (VASC)
+## What the prototype explores
 
-### 🗣️ Multilingual Support
-Accessible in **Hindi, English, Urdu, and Gujarati** to reach diverse users.
+- Image-based classification across seven skin-lesion categories, as described by the project.
+- A multilingual interface concept covering Hindi, English, Urdu, and Gujarati.
+- Guided image capture and a result/recommendation flow.
+- A specialist-discovery concept for connecting users with dermatology care.
+- Android-first interaction design for constrained or low-connectivity contexts.
 
-### 📷 Smart Image Capture
-Guided process to help users take high-quality skin photos, with real-time feedback for accurate analysis.
+## Technology
 
-### ⚡ Instant Diagnosis & Recommendations
-Delivers a probable diagnosis with a **confidence score**, along with steps for home care or professional consultation.
+| Layer | Project technologies |
+|---|---|
+| Mobile app | Kotlin, Android |
+| On-device model | TensorFlow Lite / MobileNetV2 (as documented in the project) |
+| Data and networking | Room / Retrofit (listed in the original project documentation; verify configuration before extending) |
+| UI | Android Material components |
 
-### 🩺 Referral Network
-Connects users to local dermatologists or **telemedicine** options when needed.
+## Screenshots
 
-### 🌐 Offline Functionality
-Works without internet; syncs when reconnected—ideal for remote locations.
+<p align="center">
+  <img src="https://github.com/01neelesh/Derma-Mitra/blob/main/screenshot/splashscreen.png?raw=true" alt="Splash screen" width="180"/>
+  <img src="https://github.com/01neelesh/Derma-Mitra/blob/main/screenshot/homepage.png?raw=true" alt="Home screen" width="180"/>
+  <img src="https://github.com/01neelesh/Derma-Mitra/blob/main/screenshot/analysisPage.png?raw=true" alt="Analysis flow" width="180"/>
+  <img src="https://github.com/01neelesh/Derma-Mitra/blob/main/screenshot/result%20page.png?raw=true" alt="Result screen" width="180"/>
+</p>
 
-### 👨‍💻 Simple UI/UX
-Designed for clarity and ease of use, including large visuals and plain-language explanations.
+## Run locally
 
-### 🔐 Secure by Design
-End-to-end encryption with HIPAA and GDPR compliance ensures strong data privacy.
+1. Install Android Studio and the Android SDK required by the project.
+2. Clone the repository:
 
----
+   ```bash
+   git clone https://github.com/01neelesh/Derma-Mitra.git
+   cd Derma-Mitra
+   ```
 
-## 💡 Why It Matters
+3. Open the project in Android Studio.
+4. Allow Gradle sync to complete.
+5. Run on an emulator or compatible Android device.
 
-Access to dermatologists is limited in many rural areas. **Derma Mitra** brings early detection to the user's fingertips, helping reduce delays and improve health outcomes without relying solely on in-person visits.
+The exact build requirements are determined by the Gradle configuration in this repository.
 
----
+## Responsible-use boundaries
 
-## 🛠️ Tech Stack
+- Predictions are not diagnoses.
+- Do not use this prototype to make treatment decisions.
+- Do not upload identifiable or sensitive patient images to public services.
+- No clinical performance, privacy certification, or regulatory approval is claimed here.
 
-| Layer        | Tech                                   |
-|--------------|----------------------------------------|
-| Frontend     | Kotlin (Android)                       |
-| Backend      | Retrofit2 (APIs), Room DB (SQLite)     |
-| AI Model     | TensorFlow Lite w/ MobileNetV2         |
-| UI/UX Design | Android Material Design                |
+## Ideas to investigate next
 
----
-
-## 🚀 Getting Started
-
-### 🧰 Prerequisites
-- Android Studio
-- Kotlin SDK
-- Basic Android development knowledge
-
-### 🧱 Installation
-
-```bash
-git clone https://github.com/01neelesh/Derma-Mitra.git
-cd Derma-Mitra
-```
-
-1. **Open in Android Studio**  
-   Load the project directory.
-
-2. **Sync Gradle**  
-   Allow Gradle to resolve and download dependencies.
-
-3. **Run the App**  
-   Connect an Android device or start an emulator.
+- Document model provenance, dataset permissions, and evaluation methodology.
+- Add clear uncertainty messaging and a safe fallback when the model cannot classify.
+- Test accessibility, language quality, and device compatibility.
+- Review data storage, consent, and privacy handling before any real-world pilot.
 
 ---
 
-<h2>📸 Snapshots</h2>
-
-<!-- First Row -->
-<div align="center">
-  <img src="https://github.com/01neelesh/Derma-Mitra/blob/main/screenshot/splashscreen.png?raw=true" alt="Onboarding" width="200" style="margin: 8px;" />
-  <img src="https://github.com/01neelesh/Derma-Mitra/blob/main/screenshot/username.png?raw=true" alt="Language selection" width="200" style="margin: 8px;" />
-  <img src="https://github.com/01neelesh/Derma-Mitra/blob/main/screenshot/create%20profile.png?raw=true" alt="Registration" width="200" style="margin: 8px;" />
-  <img src="https://github.com/01neelesh/Derma-Mitra/blob/main/screenshot/treatment%20options.png?raw=true" alt="Treatment" width="200" style="margin: 8px;" />
-</div>
-
-<!-- Second Row -->
-<div align="center">
-  <img src="https://github.com/01neelesh/Derma-Mitra/blob/main/screenshot/homepage.png?raw=true" alt="Home / Scan page" width="200" style="margin: 8px;" />
-  <img src="https://github.com/01neelesh/Derma-Mitra/blob/main/screenshot/analysisPage.png?raw=true" alt="Image Analysis" width="200" style="margin: 8px;" />
-  <img src="https://github.com/01neelesh/Derma-Mitra/blob/main/screenshot/result%20page.png?raw=true" alt="Diagnosis Result" width="200" style="margin: 8px;" />
-  <img src="https://github.com/01neelesh/Derma-Mitra/blob/main/screenshot/nearby%20dermatologists.png?raw=true" alt="Nearby Dermatologist" width="200" style="margin: 8px;" />
-</div>
-
-
-## 🛣️ Roadmap: Future Upgrades
-
-- 🔴 **Telemedicine Integration**  
-  Live consultation with dermatologists via in-app video
-
-- 🔬 **Expanded Diagnosis**  
-  Include bacterial, fungal & rare skin diseases
-
-- 🧑‍⚕️ **Community Health Worker Version**  
-  Tools for field workers in remote regions
-
-- 🏥 **Govt Program Integration**  
-  Align with national health initiatives
-
-- 🧠 **Explainable AI**  
-  Help users understand “why” behind AI decisions
-
----
-
-## 🤝 Contributions Welcome
-
-Have an idea or fix? Fork the repo, create a new branch, and open a pull request. Let’s build something impactful together! ✨
-
----
-
-## 📞 Contact
-
-For feedback or inquiries:
-
-**[Neelesh Chaturvedi]**  
-📧 [neeleshchaturvedi233@gmail.com]
-
----
-
-> _“A simple photo today can save a life tomorrow.” – Derma Mitra Team_
+Built as an exploration of mobile technology for a real-world problem.
